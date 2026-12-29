@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "2026-12-24",
+    "category": "Food",
+    "amount": 200.0,
+    "note": "Thali"
+  },
+  {
+    "id": 2,
+    "date": "2026-12-22",
+    "category": "Transport",
+    "amount": 500.0,
+    "note": "metro"
+  }
+]
